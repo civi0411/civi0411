@@ -62,5 +62,3 @@ I'm working toward becoming a **research-minded, end-to-end AI engineer** — so
 * 🔗 **LinkedIn:** [linkedin.com/in/civi0411](https://www.linkedin.com/in/civi0411/)
 
 > Open to **research internships and AI/Data Science engineering opportunities** where I can learn, contribute, and help turn research ideas into practical systems.
-
-thiết kế cái này kiểu gọn gàng công nghệ mà HTML nhìn ảo ảo vào được ko
