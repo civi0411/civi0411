@@ -47,47 +47,37 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="38%" valign="top">
 
-##### 🏗️ Engineering
+#### 🏗️ Engineering
 
-<a href="https://github.com/civi0411/Custos">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=Custos&theme=dark&description_lines_count=1" width="300" />
-</a>
+**[Custos](https://github.com/civi0411/Custos)** <sub>· Rust · ⭐ 20 · 🍴 1</sub>
 
-<br/>
+<sub>High-performance Rust systems project. *(Update a 1-line description in repo About).*</sub>
 
 <sub>More engineering projects coming soon.</sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="62%" valign="top">
 
-##### 🔬 Research
+#### 🔬 Research
 
-<a href="https://github.com/civi0411/PINNs-BasketOption-Extrapolation">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=PINNs-BasketOption-Extrapolation&theme=dark&description_lines_count=1" width="300" />
-</a>
+**[PINNs-BasketOption-Extrapolation](https://github.com/civi0411/PINNs-BasketOption-Extrapolation)** <sub>· Jupyter</sub>  
+<sub>PINNs & hard-constraint ICPINNs solving multi-asset Black-Scholes PDEs, outperforming pure NNs in OOD tail-risk with sub-ms inference.</sub>
 
-<br/>
+**[Hybrid-GAN-RL-XGBoost-FraudDetection](https://github.com/civi0411/Hybrid-GAN-RL-XGBoost-FraudDetection)** <sub>· Python</sub>  
+<sub>GAN data augmentation + RL (PPO) adaptive sample filtering + XGBoost classification on IEEE-CIS Fraud Detection.</sub>
 
-<a href="https://github.com/civi0411/Hybrid-GAN-RL-XGBoost-FraudDetection">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=Hybrid-GAN-RL-XGBoost-FraudDetection&theme=dark&description_lines_count=1" width="300" />
-</a>
+**[CrossLingual-ABSA](https://github.com/civi0411/CrossLingual-ABSA)** <sub>· Jupyter</sub>  
+<sub>Cross-lingual Aspect-Based Sentiment Analysis: transferring from English (EN) to Vietnamese (VI), German (DE), and Chinese (ZH).</sub>
 
-<br/>
-
-<a href="https://github.com/civi0411/CrossLingual-ABSA">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=CrossLingual-ABSA&theme=dark&description_lines_count=1" width="300" />
-</a>
-
-<br/>
-
-<a href="https://github.com/civi0411/Decoupled-OldPhoto-Restoration">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=Decoupled-OldPhoto-Restoration&theme=dark&description_lines_count=1" width="300" />
-</a>
+**[Decoupled-OldPhoto-Restoration](https://github.com/civi0411/Decoupled-OldPhoto-Restoration)** <sub>· Python</sub>  
+<sub>Zero-real-photo synthetic pretraining (DIV2K + CrackForest), Attention U-Net / ResNet-34 defect segmentation, hybrid CV mask refinement, LaMa inpainting, color/face restoration.</sub>
 
 </td>
 </tr>
 </table>
 
 ---
+
+> Open to **research internships** and **AI / Data Science engineering** opportunities.
