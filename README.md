@@ -1,64 +1,85 @@
 ## Hi! I'm Vĩ 👋
 
-> **Data Science · Applied AI · Quantitative Finance**
+**Data Science · Applied AI · Quantitative Finance**
 
-### 🌐 Portfolio & Research Blog
+🌐 [viquantai.pages.dev](https://viquantai.pages.dev) · 📧 [cuuvi985@gmail.com](mailto:cuuvi985@gmail.com) · 🔗 [linkedin.com/in/civi0411](https://www.linkedin.com/in/civi0411/)
 
-➜ [viquantai.pages.dev](https://viquantai.pages.dev)
-
----
-
-I'm a **final-year Data Science student** at the **University of Science, VNU-HCM (HCMUS)** and a participant in the **Applied AI Talent Program at VinUniversity**.
-
-My main interest lies at the intersection of **Applied AI, Data Science, and Quantitative Finance**. I am particularly interested in how machine learning, statistical modeling, and modern AI systems can be applied to financial data and decision-making.
-
-I'm working toward becoming a **research-minded, end-to-end AI engineer** — someone who can understand a research idea, build and evaluate the model, and turn it into a usable system.
-
+> Final-year Data Science @ **HCMUS** · Applied AI Talent Program @ **VinUniversity**
+>
+> Building **research-minded, end-to-end AI systems** at the intersection of **Applied AI, Data Science, and Quantitative Finance**.
+>
 > **Research → Modeling → Engineering → Product**
 
 ---
 
-### 🔬 Current Focus
+### 🔬 Focus
 
-#### 🧠 Applied AI & Machine Learning
+**🧠 Applied AI & Machine Learning**
+- ML · DL · NLP/LLMs
+- RAG systems, AI agents, multi-agent workflows
+- End-to-end ML pipelines (data → train → eval → serve)
+- AI evaluation for reliability & practical usefulness
 
-* Building projects with **machine learning, deep learning, and NLP/LLMs**
-* Exploring **RAG systems, AI agents, and multi-agent workflows**
-* Developing end-to-end ML pipelines for data processing, training, and evaluation
-* Learning how to evaluate AI systems for reliability and practical usefulness
+**📊 Quantitative Finance & Data Science**
+- Financial time series, forecasting, market data analysis
+- Portfolio modeling · risk measurement · backtesting
+- Statistical & ML methods applied to financial problems
+- Re-implementing algorithms to sharpen mathematical foundations
 
-#### 📊 Quantitative Finance & Data Science
-
-* Exploring **financial time series, forecasting, and market data analysis**
-* Studying portfolio modeling, risk measurement, and backtesting
-* Applying statistical and machine-learning methods to financial problems
-* Re-implementing selected algorithms to strengthen my mathematical foundations
-
-#### 🚀 Research-to-Product Engineering
-
-* Reading papers and translating research ideas into working prototypes
-* Turning models into applications through APIs and simple user interfaces
-* Learning deployment, experiment tracking, Docker, and MLOps fundamentals
-* Building toward reliable and reproducible AI systems
+**🚀 Research → Product Engineering**
+- Paper-to-prototype translation
+- APIs (FastAPI) + simple UIs (Streamlit / Gradio)
+- Deployment · experiment tracking · Docker · MLOps fundamentals
+- Reproducible & reliable AI systems
 
 <details>
-<summary><strong>Tech Stack & Tools</strong></summary>
+<summary><strong>🛠 Tech Stack & Tools</strong></summary>
 
 <br>
 
-**Languages:** Python, SQL, C/C++, Rust (learning)
-**Data & ML:** NumPy, pandas, scikit-learn, PyTorch, XGBoost, statsmodels
-**LLM & AI:** RAG, LangChain, LlamaIndex, agent workflows, prompting, evaluation
-**Engineering:** FastAPI, Streamlit, Gradio, Git, Docker, Linux, MLflow
-**Current domains:** NLP, time series, quantitative finance, AI agents
+| Area | Stack |
+|---|---|
+| **Languages** | Python, SQL, C/C++, Rust *(learning)* |
+| **Data & ML** | NumPy, pandas, scikit-learn, PyTorch, XGBoost, statsmodels |
+| **LLM & AI** | RAG, LangChain, LlamaIndex, agent workflows, prompting, evaluation |
+| **Engineering** | FastAPI, Streamlit, Gradio, Git, Docker, Linux, MLflow |
+| **Domains** | NLP · time series · quantitative finance · AI agents |
 
 </details>
 
 ---
 
-### 📬 Let's Connect
+### 📌 Selected Projects
 
-* 📧 **Email:** [cuuvi985@gmail.com](mailto:cuuvi985@gmail.com)
-* 🔗 **LinkedIn:** [linkedin.com/in/civi0411](https://www.linkedin.com/in/civi0411/)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-> Open to **research internships and AI/Data Science engineering opportunities** where I can learn, contribute, and help turn research ideas into practical systems.
+#### 🏗️ Engineering
+
+> End-to-end systems, pipelines, APIs, deployed apps.
+
+- **[repo-1](https://github.com/YOUR_USER/repo-1)** — one-liner về project (stack + outcome)
+- **[repo-2](https://github.com/YOUR_USER/repo-2)** — one-liner
+- **[repo-3](https://github.com/YOUR_USER/repo-3)** — one-liner
+- **[repo-4](https://github.com/YOUR_USER/repo-4)** — one-liner
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔬 Research
+
+> Papers re-implemented, experiments, benchmarks, notebooks.
+
+- **[repo-5](https://github.com/YOUR_USER/repo-5)** — one-liner (paper / hypothesis + result)
+- **[repo-6](https://github.com/YOUR_USER/repo-6)** — one-liner
+- **[repo-7](https://github.com/YOUR_USER/repo-7)** — one-liner
+- **[repo-8](https://github.com/YOUR_USER/repo-8)** — one-liner
+
+</td>
+</tr>
+</table>
+
+---
+
+> Open to **research internships** and **AI / Data Science engineering** opportunities.
