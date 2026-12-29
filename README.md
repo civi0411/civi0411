@@ -91,5 +91,3 @@
 </table>
 
 ---
-
-> Open to **research internships** and **AI / Data Science engineering** opportunities.
