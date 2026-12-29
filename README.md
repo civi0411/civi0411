@@ -2,13 +2,8 @@
 
 **Data Science · Applied AI · Quantitative Finance**
 
-🌐 [viquantai.pages.dev](https://viquantai.pages.dev) · 📧 [cuuvi985@gmail.com](mailto:cuuvi985@gmail.com) · 🔗 [linkedin.com/in/civi0411](https://www.linkedin.com/in/civi0411/)
-
-> Final-year Data Science @ **HCMUS** · Applied AI Talent Program @ **VinUniversity**
->
-> Building **research-minded, end-to-end AI systems** at the intersection of **Applied AI, Data Science, and Quantitative Finance**.
->
-> **Research → Modeling → Engineering → Product**
+· 📧 [cuuvi985@gmail.com](mailto:cuuvi985@gmail.com) 
+· 🔗 [linkedin.com/in/civi0411](https://www.linkedin.com/in/civi0411/)
 
 ---
 
