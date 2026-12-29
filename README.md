@@ -49,33 +49,41 @@
 <tr>
 <td width="50%" valign="top">
 
-#### 🏗️ Engineering
+##### 🏗️ Engineering
 
 <a href="https://github.com/civi0411/Custos">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=Custos&theme=dark&description_lines_count=2" width="100%" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=Custos&theme=dark&description_lines_count=1" width="300" />
 </a>
 
-<br/><br/>
+<br/>
+
+<sub>More engineering projects coming soon.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### 🔬 Research 
+##### 🔬 Research
 
 <a href="https://github.com/civi0411/PINNs-BasketOption-Extrapolation">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=PINNs-BasketOption-Extrapolation&theme=dark&description_lines_count=2" width="100%" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=PINNs-BasketOption-Extrapolation&theme=dark&description_lines_count=1" width="300" />
 </a>
+
+<br/>
 
 <a href="https://github.com/civi0411/Hybrid-GAN-RL-XGBoost-FraudDetection">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=Hybrid-GAN-RL-XGBoost-FraudDetection&theme=dark&description_lines_count=2" width="100%" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=Hybrid-GAN-RL-XGBoost-FraudDetection&theme=dark&description_lines_count=1" width="300" />
 </a>
+
+<br/>
 
 <a href="https://github.com/civi0411/CrossLingual-ABSA">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=CrossLingual-ABSA&theme=dark&description_lines_count=2" width="100%" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=CrossLingual-ABSA&theme=dark&description_lines_count=1" width="300" />
 </a>
 
+<br/>
+
 <a href="https://github.com/civi0411/Decoupled-OldPhoto-Restoration">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=Decoupled-OldPhoto-Restoration&theme=dark&description_lines_count=2" width="100%" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=civi0411&repo=Decoupled-OldPhoto-Restoration&theme=dark&description_lines_count=1" width="300" />
 </a>
 
 </td>
