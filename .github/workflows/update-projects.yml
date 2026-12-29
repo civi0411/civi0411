@@ -1,0 +1,87 @@
+name: Update Selected Projects
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-projects:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch repo metadata and update README
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: civi0411
+          ENG_REPOS: Custos
+          RES_REPOS: PINNs-BasketOption-Extrapolation,Hybrid-GAN-RL-XGBoost-FraudDetection,CrossLingual-ABSA,Decoupled-OldPhoto-Restoration
+        run: |
+          python3 - <<'PY'
+          import os, json, html, urllib.request
+
+          user = os.environ["USERNAME"]
+          token = os.environ["GH_TOKEN"]
+          eng_repos = [r.strip() for r in os.environ["ENG_REPOS"].split(",") if r.strip()]
+          res_repos = [r.strip() for r in os.environ["RES_REPOS"].split(",") if r.strip()]
+
+          def fetch(repo):
+              req = urllib.request.Request(
+                  f"https://api.github.com/repos/{user}/{repo}",
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Accept": "application/vnd.github+json",
+                      "User-Agent": "readme-updater"
+                  }
+              )
+              with urllib.request.urlopen(req) as resp:
+                  return json.loads(resp.read().decode())
+
+          def render(repo):
+              d = fetch(repo)
+              name = html.escape(d["name"])
+              url = d["html_url"]
+              desc = d.get("description") or "*(Chưa có mô tả trong About)*"
+              desc = html.escape(desc)
+              lang = d.get("language") or "—"
+              stars = d.get("stargazers_count", 0)
+              forks = d.get("forks_count", 0)
+              meta = f"{lang} · ⭐ {stars} · 🍴 {forks}"
+              return (
+                  f'<b><a href="{url}">{name}</a></b> <sub>· {html.escape(meta)}</sub><br/>\n'
+                  f'<sub>{desc}</sub><br/><br/>\n'
+              )
+
+          eng_html = "".join(render(r) for r in eng_repos)
+          res_html = "".join(render(r) for r in res_repos)
+
+          path = "README.md"
+          text = open(path, encoding="utf-8").read()
+
+          import re
+          text = re.sub(
+              r"<!-- ENG-START -->.*?<!-- ENG-END -->",
+              f"<!-- ENG-START -->\n{eng_html}\n<!-- ENG-END -->",
+              text, flags=re.S
+          )
+          text = re.sub(
+              r"<!-- RES-START -->.*?<!-- RES-END -->",
+              f"<!-- RES-START -->\n{res_html}\n<!-- RES-END -->",
+              text, flags=re.S
+          )
+
+          open(path, "w", encoding="utf-8").write(text)
+          print("Updated README.md")
+          PY
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: auto-update selected projects"
+          git push
