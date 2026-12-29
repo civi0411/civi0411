@@ -15,20 +15,19 @@
 ### 🔬 Focus
 
 **🧠 Applied AI & Machine Learning**
-- ML · DL · NLP/LLMs
-- RAG systems, AI agents, multi-agent workflows
+- ML · DL · NLP/LLMs · RAG systems · AI agents & multi-agent workflows
 - End-to-end ML pipelines (data → train → eval → serve)
 - AI evaluation for reliability & practical usefulness
 
 **📊 Quantitative Finance & Data Science**
-- Financial time series, forecasting, market data analysis
+- Financial time series · forecasting · market data analysis
 - Portfolio modeling · risk measurement · backtesting
 - Statistical & ML methods applied to financial problems
 - Re-implementing algorithms to sharpen mathematical foundations
 
 **🚀 Research → Product Engineering**
 - Paper-to-prototype translation
-- APIs (FastAPI) + simple UIs (Streamlit / Gradio)
+- APIs (FastAPI) + UIs (Streamlit / Gradio)
 - Deployment · experiment tracking · Docker · MLOps fundamentals
 - Reproducible & reliable AI systems
 
@@ -57,24 +56,32 @@
 
 #### 🏗️ Engineering
 
-> End-to-end systems, pipelines, APIs, deployed apps.
+<a href="https://github.com/YOUR_USERNAME/Custos">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=Custos&theme=dark&description_lines_count=2" width="100%" />
+</a>
 
-- **[repo-1](https://github.com/YOUR_USER/repo-1)** — one-liner về project (stack + outcome)
-- **[repo-2](https://github.com/YOUR_USER/repo-2)** — one-liner
-- **[repo-3](https://github.com/YOUR_USER/repo-3)** — one-liner
-- **[repo-4](https://github.com/YOUR_USER/repo-4)** — one-liner
+<br/><br/>
 
 </td>
 <td width="50%" valign="top">
 
-#### 🔬 Research
+#### 🔬 Research 
 
-> Papers re-implemented, experiments, benchmarks, notebooks.
+<a href="https://github.com/YOUR_USERNAME/PINNs-BasketOption-Extrapolation">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=PINNs-BasketOption-Extrapolation&theme=dark&description_lines_count=2" width="100%" />
+</a>
 
-- **[repo-5](https://github.com/YOUR_USER/repo-5)** — one-liner (paper / hypothesis + result)
-- **[repo-6](https://github.com/YOUR_USER/repo-6)** — one-liner
-- **[repo-7](https://github.com/YOUR_USER/repo-7)** — one-liner
-- **[repo-8](https://github.com/YOUR_USER/repo-8)** — one-liner
+<a href="https://github.com/YOUR_USERNAME/Hybrid-GAN-RL-XGBoost-FraudDetection">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=Hybrid-GAN-RL-XGBoost-FraudDetection&theme=dark&description_lines_count=2" width="100%" />
+</a>
+
+<a href="https://github.com/YOUR_USERNAME/CrossLingual-ABSA">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=CrossLingual-ABSA&theme=dark&description_lines_count=2" width="100%" />
+</a>
+
+<a href="https://github.com/YOUR_USERNAME/Decoupled-OldPhoto-Restoration">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=Decoupled-OldPhoto-Restoration&theme=dark&description_lines_count=2" width="100%" />
+</a>
 
 </td>
 </tr>
