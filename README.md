@@ -51,7 +51,7 @@
 
 #### 🏗️ Engineering
 
-<a href="https://github.com/YOUR_USERNAME/Custos">
+<a href="https://github.com/civi0411/Custos">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=Custos&theme=dark&description_lines_count=2" width="100%" />
 </a>
 
@@ -62,20 +62,20 @@
 
 #### 🔬 Research 
 
-<a href="https://github.com/YOUR_USERNAME/PINNs-BasketOption-Extrapolation">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=PINNs-BasketOption-Extrapolation&theme=dark&description_lines_count=2" width="100%" />
+<a href="https://github.com/civi0411/PINNs-BasketOption-Extrapolation">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=civi0411&repo=PINNs-BasketOption-Extrapolation&theme=dark&description_lines_count=2" width="100%" />
 </a>
 
-<a href="https://github.com/YOUR_USERNAME/Hybrid-GAN-RL-XGBoost-FraudDetection">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=Hybrid-GAN-RL-XGBoost-FraudDetection&theme=dark&description_lines_count=2" width="100%" />
+<a href="https://github.com/civi0411/Hybrid-GAN-RL-XGBoost-FraudDetection">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=civi0411&repo=Hybrid-GAN-RL-XGBoost-FraudDetection&theme=dark&description_lines_count=2" width="100%" />
 </a>
 
-<a href="https://github.com/YOUR_USERNAME/CrossLingual-ABSA">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=CrossLingual-ABSA&theme=dark&description_lines_count=2" width="100%" />
+<a href="https://github.com/civi0411/CrossLingual-ABSA">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=civi0411&repo=CrossLingual-ABSA&theme=dark&description_lines_count=2" width="100%" />
 </a>
 
-<a href="https://github.com/YOUR_USERNAME/Decoupled-OldPhoto-Restoration">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=Decoupled-OldPhoto-Restoration&theme=dark&description_lines_count=2" width="100%" />
+<a href="https://github.com/civi0411/Decoupled-OldPhoto-Restoration">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=civi0411&repo=Decoupled-OldPhoto-Restoration&theme=dark&description_lines_count=2" width="100%" />
 </a>
 
 </td>
