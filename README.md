@@ -46,8 +46,8 @@
 </tr>
 </table>
 
-<details>
-<summary><strong>🛠 Tech Stack & Tools</strong></summary>
+
+### 🛠 Tech Stack & Tools</strong></summary>
 
 <br>
 
