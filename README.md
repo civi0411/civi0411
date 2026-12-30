@@ -9,22 +9,42 @@
 
 ### 🔬 Focus
 
-**🧠 Applied AI & Machine Learning**
-- ML · DL · NLP/LLMs · RAG systems · AI agents & multi-agent workflows
-- End-to-end ML pipelines (data → train → eval → serve)
-- AI evaluation for reliability & practical usefulness
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
 
-**📊 Quantitative Finance & Data Science**
-- Financial time series · forecasting · market data analysis
-- Portfolio modeling · risk measurement · backtesting
-- Statistical & ML methods applied to financial problems
-- Re-implementing algorithms to sharpen mathematical foundations
+**🧠 Applied AI & ML**  
+<sub>
+• ML · DL · NLP/LLMs · RAG systems · AI agents & multi-agent workflows<br/>
+• End-to-end ML pipelines (data → train → eval → serve)<br/>
+• AI evaluation for reliability & practical usefulness
+</sub>
 
-**🚀 Research → Product Engineering**
-- Paper-to-prototype translation
-- APIs (FastAPI) + UIs (Streamlit / Gradio)
-- Deployment · experiment tracking · Docker · MLOps fundamentals
-- Reproducible & reliable AI systems
+</td>
+<td width="33%" valign="top">
+
+**📊 Quant Finance & Data Science**  
+<sub>
+• Financial time series · forecasting · market data analysis<br/>
+• Portfolio modeling · risk measurement · backtesting<br/>
+• Statistical & ML methods for financial problems<br/>
+• Re-implementing algorithms for math foundations
+</sub>
+
+</td>
+<td width="34%" valign="top">
+
+**🚀 Research → Product**  
+<sub>
+• Paper-to-prototype translation<br/>
+• APIs (FastAPI) + UIs (Streamlit / Gradio)<br/>
+• Deployment · experiment tracking · Docker · MLOps<br/>
+• Reproducible & reliable AI systems
+</sub>
+
+</td>
+</tr>
+</table>
 
 <details>
 <summary><strong>🛠 Tech Stack & Tools</strong></summary>
@@ -45,37 +65,41 @@
 
 ### 📌 Selected Projects
 
-<table>
+<table width="100%">
+<thead>
 <tr>
-<td width="38%" valign="top">
-
-#### 🏗️ Engineering
+<th width="32%" align="left">🏗️ Engineering</th>
+<th width="68%" align="left">🔬 Research</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="32%" valign="top">
 
 <!-- ENG-START -->
-<b><a href="https://github.com/civi0411/Custos">Custos</a></b> <sub>· Rust · ⭐ 20 · 🍴 1</sub><br/>
+<b><a href="https://github.com/civi0411/Custos">Custos</a></b> <sub>· <code>Rust</code> · ⭐ 20 · 🍴 1</sub><br/>
 <sub>*(Chưa có mô tả trong About)*</sub><br/><br/>
 
 <!-- ENG-END -->
 
 </td>
-<td width="62%" valign="top">
-
-#### 🔬 Research
+<td width="68%" valign="top">
 
 <!-- RES-START -->
-<b><a href="https://github.com/civi0411/PINNs-BasketOption-Extrapolation">PINNs-BasketOption-Extrapolation</a></b> <sub>· Jupyter Notebook · ⭐ 0 · 🍴 0</sub><br/>
+<b><a href="https://github.com/civi0411/PINNs-BasketOption-Extrapolation">PINNs-BasketOption-Extrapolation</a></b> <sub>· <code>Jupyter Notebook</code> · ⭐ 0 · 🍴 0</sub><br/>
 <sub>PINNs &amp; hard-constraint ICPINNs solving multi-asset Black-Scholes PDEs, outperforming pure NNs in OOD tail-risk with sub-ms inference.</sub><br/><br/>
-<b><a href="https://github.com/civi0411/Hybrid-GAN-RL-XGBoost-FraudDetection">Hybrid-GAN-RL-XGBoost-FraudDetection</a></b> <sub>· Python · ⭐ 0 · 🍴 0</sub><br/>
+<b><a href="https://github.com/civi0411/Hybrid-GAN-RL-XGBoost-FraudDetection">Hybrid-GAN-RL-XGBoost-FraudDetection</a></b> <sub>· <code>Python</code> · ⭐ 0 · 🍴 0</sub><br/>
 <sub>A hybrid framework combining GANs for data augmentation, Reinforcement Learning (PPO) for adaptive sample filtering, and XGBoost for classification, evaluated on the IEEE-CIS Fraud Detection dataset.</sub><br/><br/>
-<b><a href="https://github.com/civi0411/CrossLingual-ABSA">CrossLingual-ABSA</a></b> <sub>· Jupyter Notebook · ⭐ 0 · 🍴 0</sub><br/>
+<b><a href="https://github.com/civi0411/CrossLingual-ABSA">CrossLingual-ABSA</a></b> <sub>· <code>Jupyter Notebook</code> · ⭐ 0 · 🍴 0</sub><br/>
 <sub>Cross-lingual Aspect-Based Sentiment Analysis, transferring from English (EN) to Vietnamese (VI), German (DE), and Chinese (ZH).</sub><br/><br/>
-<b><a href="https://github.com/civi0411/Decoupled-OldPhoto-Restoration">Decoupled-OldPhoto-Restoration</a></b> <sub>· Python · ⭐ 0 · 🍴 0</sub><br/>
+<b><a href="https://github.com/civi0411/Decoupled-OldPhoto-Restoration">Decoupled-OldPhoto-Restoration</a></b> <sub>· <code>Python</code> · ⭐ 0 · 🍴 0</sub><br/>
 <sub>Decoupled pipeline with zero-real-photo synthetic pretraining (DIV2K + CrackForest), Attention U-Net / ResNet-34 defect segmentation, hybrid CV mask refinement, LaMa inpainting, and color/face recovery.</sub><br/><br/>
 
 <!-- RES-END -->
 
 </td>
 </tr>
+</tbody>
 </table>
 
 ---
